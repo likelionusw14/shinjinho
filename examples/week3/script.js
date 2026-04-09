@@ -12,6 +12,8 @@ let count = document.querySelector("#count b");
 let todos = [];
 let mode = "all";
 
+console.log("신진호 week3");
+
 allBtn.addEventListener("click", () => {
     mode = "all";
     updateActiveButton();
